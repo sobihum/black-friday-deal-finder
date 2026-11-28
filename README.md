@@ -17,3 +17,7 @@ Then open http://localhost:8080 — the site is static files under app/ and work
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
+
+## Dataset notes
+
+48 real deals, verified on 28 Nov 2026 across 10 stores. Signal split: 13 NEW LOW / 34 STRONG / 1 ROUTINE. Honest caveat: 42 of the 48 links go to a store search page rather than the direct product page, because several stores blocked direct product fetching — the prices themselves were still verified against the live store pages.
