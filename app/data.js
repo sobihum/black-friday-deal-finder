@@ -629,3 +629,22 @@ export const deals = [
     "was": 199.99
   }
 ];
+
+// ---------------------------------------------------------------------------
+// Dataset notes — appended by hand, 28 Nov 2026
+// ---------------------------------------------------------------------------
+// This dataset holds 48 real deals, each one verified on 28 Nov 2026.
+// The deals span 10 stores, so the coverage is broad rather than tied to
+// a single retailer or a single category of goods.
+// Every deal carries a signal label that reflects how good the price is
+// relative to its recent history, not just how large the discount looks.
+// The split across the whole set is 13 NEW LOW, 34 STRONG, and 1 ROUTINE.
+// A NEW LOW means the price is the lowest seen in the checked history.
+// A STRONG deal is a solid saving that stops short of a new low.
+// ROUTINE marks a deal that is ordinary: a discount, but nothing special.
+// One honest caveat about the links: 42 of the 48 links point to a store
+// search page for the product rather than to the direct product page.
+// That happened because several stores blocked direct product fetching,
+// so the search page is the closest verifiable link that still works.
+// The prices themselves were still checked against the live store pages.
+// ---------------------------------------------------------------------------
